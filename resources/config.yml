@@ -1,0 +1,52 @@
+# Couleurs : codes &a, &l..., &#rrggbb et %gradient#debut#fin%texte%gradient%.
+# Un espace = 4 pixels, une ligne en fait 270.
+
+description:
+  - "&r                    &b❄ %gradient#55FF55#FFC21A%&lᴄʟᴏᴠᴇʀ ɢᴀᴍᴇs%gradient% &b❄"
+  - "&r          %gradient#FFFFFF#7FD8FF%Joyeuses fêtes à tous les joueurs%gradient% &#FF4D4D❤"
+
+hover:
+  - "&a🍀 %gradient#55FF55#FFC21A%&lᴄʟᴏᴠᴇʀ ɢᴀᴍᴇs%gradient%"
+  - "&7Discord &8▶ &9dsc.clovergames.fr"
+  - "&7Site &8▶ &fclovergames.fr"
+  - "&7Boutique &8▶ &6store.clovergames.fr"
+
+# Clients 1.21.9 et plus uniquement. Sprite animé : minecraft:gui / minecraft:icon/trial_available.
+sprites:
+  "❄":
+    atlas: "minecraft:items"
+    sprite: "minecraft:item/snowball"
+  "⚠":
+    atlas: "minecraft:gui"
+    sprite: "minecraft:dialog/warning_button"
+
+# Pendant une maintenance. Commande /maintenance, permissions clover.maintenance et clover.maintenance.bypass.
+maintenance:
+  description:
+    - "&r                    &e⚠ %gradient#55FF55#FFC21A%&lᴄʟᴏᴠᴇʀ ɢᴀᴍᴇs%gradient% &e⚠"
+    - "&r            &cMaintenance en cours, à très vite !"
+  hover:
+    - "&7Suis le retour du serveur sur Discord"
+    - "&9dsc.clovergames.fr"
+  kick:
+    - "&e⚠ %gradient#55FF55#FFC21A%&lᴄʟᴏᴠᴇʀ ɢᴀᴍᴇs%gradient% &e⚠"
+    - "&7ᴍᴏᴅᴇ ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ"
+    - ""
+    - "&c&lLe serveur est en maintenance"
+    - "&fOn prépare la suite, on revient très vite !"
+    - ""
+    - "&7Suis notre retour sur Discord :"
+    - "&9dsc.clovergames.fr"
+  # {server} est remplacé par le nom du serveur.
+  server: "&c{server} est en maintenance, reviens un peu plus tard."
+  # Serveur où envoyer les joueurs quand celui qu'ils visent est en maintenance.
+  fallback: "lobby"
+  # Nom de chaque serveur dans les messages aux joueurs.
+  names:
+    lobby: "Le Lobby"
+    practice: "Le Practice"
+    pvpsoup: "Le PvPSoup"
+    skypvp: "Le SkyPvP"
+    bedwars: "Le BedWars"
+    creatif: "Le Créatif"
+    survie: "La Survie"

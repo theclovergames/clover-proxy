@@ -1,0 +1,5 @@
+name: CloverProxy
+main: fr.clovergames.proxy.CloverProxy
+version: 1.1.0
+author: Kaysuto
+description: Description de Clover Games dans la liste des serveurs.
